@@ -69,6 +69,26 @@ npm run report:advanced
 - execute the same suite across browsers and mobile device profiles
 - keep tests readable with role-based, label-based, and web-first assertions
 
+## Playwright Compared With Other Automation Tools
+
+No automation tool is best for every scenario. For modern web application testing, Playwright is usually the strongest default in this repo because it combines browser automation, assertions, traces, network controls, and multi-browser execution in one stack.
+
+| Tool | Strong fit | Why Playwright is often better for modern web app testing |
+| --- | --- | --- |
+| Selenium | mature WebDriver ecosystem, legacy-browser support, and large remote/grid setups | Playwright is usually quicker to stand up because browser management, test runner, tracing, screenshots, videos, and parallel execution are built in instead of being assembled from multiple layers |
+| Cypress | frontend-focused developer workflow and in-browser debugging | Playwright is broader for end-to-end automation because it supports Chromium, Firefox, and WebKit from one API, handles multi-page and multi-context flows well, and avoids some Cypress architecture constraints around general-purpose browser automation |
+| Puppeteer | browser scripting and Chrome-oriented automation | Playwright is more complete for testing because it adds a full test runner, assertions, trace viewer, cross-browser coverage, auth-state reuse, API testing, and richer reporting out of the box |
+
+### Why Playwright Is Better For Most Teams
+
+- one API covers Chromium, Firefox, WebKit, Chrome, Edge, and mobile emulation
+- auto-waiting and web-first assertions reduce flaky timing code
+- built-in traces, screenshots, videos, and HTML reports make failures easier to debug
+- API testing, authentication reuse, and network mocking are part of the same toolchain
+- Playwright also fits agent workflows well through Playwright MCP and the Playwright CLI
+
+If the main need is legacy WebDriver compatibility, very customized Selenium Grid infrastructure, or native mobile app automation, another tool may still be the better fit. But for greenfield web UI automation, Playwright is usually the more productive choice.
+
 ## Where MCP And Codex Fit
 
 - Use Playwright MCP when you want an agent to inspect and drive a live page quickly.
@@ -178,6 +198,14 @@ flowchart TD
 
 ## Source References
 
+- Playwright docs: `https://playwright.dev/`
+- Playwright auto-waiting docs: `https://playwright.dev/docs/actionability`
+- Playwright browser support docs: `https://playwright.dev/docs/browsers`
+- Playwright API testing docs: `https://playwright.dev/docs/api-testing`
+- Cypress trade-offs docs: `https://docs.cypress.io/app/references/trade-offs`
+- Selenium WebDriver docs: `https://www.selenium.dev/projects/`
+- Selenium Grid docs: `https://www.selenium.dev/documentation/grid/getting_started/`
+- Puppeteer supported browsers docs: `https://pptr.dev/supported-browsers`
 - Playwright MCP docs: `https://playwright.dev/docs/getting-started-mcp`
 - OpenAI Codex MCP docs: `https://developers.openai.com/codex/mcp`
 - OpenAI Codex prompting guide: `https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide`
