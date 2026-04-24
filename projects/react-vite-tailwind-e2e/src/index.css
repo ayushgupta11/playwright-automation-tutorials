@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: "Avenir Next", "Trebuchet MS", sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0c1014;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(242, 143, 59, 0.35);
+  color: #fff7ec;
+}
+
+@layer components {
+  .font-display {
+    font-family: "Avenir Next Condensed", "Franklin Gothic Medium", sans-serif;
+  }
+
+  .field-label {
+    @apply text-xs uppercase tracking-[0.28em] text-stone-300;
+  }
+
+  .field-input {
+    @apply w-full rounded-[1rem] border border-white/10 bg-black/25 px-4 py-3 text-sm text-white outline-none transition focus:border-amber-300/60 focus:ring-2 focus:ring-amber-300/20;
+  }
+
+  .action-button {
+    @apply inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .action-button-primary {
+    @apply bg-amber-400 text-stone-950 hover:bg-amber-300;
+  }
+
+  .action-button-secondary {
+    @apply border border-white/15 bg-white/5 text-stone-100 hover:bg-white/10;
+  }
+
+  .summary-row {
+    @apply flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-black/20 px-4 py-3;
+  }
+
+  .summary-row dt {
+    @apply uppercase tracking-[0.24em] text-stone-400;
+  }
+
+  .summary-row dd {
+    @apply m-0 font-medium text-white;
+  }
+}
+

@@ -1,0 +1,12 @@
+{
+  "name": "@kt/wiki-playwright-basics",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Small Playwright project against wikipedia.org to teach stable browser automation fundamentals.",
+  "scripts": {
+    "test": "playwright test -c playwright.config.ts",
+    "test:headed": "playwright test -c playwright.config.ts --headed",
+    "report": "playwright show-report playwright-report"
+  }
+}
+

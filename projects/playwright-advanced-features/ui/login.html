@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Release Radar Login</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell shell--centered">
+      <section class="panel panel--login">
+        <p class="eyebrow">Setup project target</p>
+        <h1>Release Radar</h1>
+        <p class="lede">
+          This login screen exists purely to demonstrate authenticated storage reuse in Playwright.
+        </p>
+
+        <form id="login-form" class="form">
+          <label>
+            <span>Workspace</span>
+            <select id="workspace" name="workspace">
+              <option value="release-war-room">Release War Room</option>
+              <option value="qa-observatory">QA Observatory</option>
+              <option value="mobile-ops">Mobile Ops</option>
+            </select>
+          </label>
+
+          <button type="submit">Sign in as Demo User</button>
+        </form>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
+

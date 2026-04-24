@@ -1,0 +1,13 @@
+{
+  "name": "@kt/playwright-mcp-codex",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Demo project showing how to connect Playwright MCP to Codex and use it against a deterministic local target.",
+  "scripts": {
+    "demo": "node server.mjs",
+    "test": "playwright test -c playwright.config.ts",
+    "test:headed": "playwright test -c playwright.config.ts --headed",
+    "report": "playwright show-report playwright-report"
+  }
+}
+

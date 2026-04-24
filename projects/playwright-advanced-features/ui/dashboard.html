@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Release Radar Dashboard</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero-row">
+        <div>
+          <p class="eyebrow">Authenticated dashboard</p>
+          <h1>Release Radar</h1>
+          <p class="lede">
+            Use this page to demonstrate storage-state reuse, fixtures, route mocking, API checks,
+            project-based browser execution, and trace-on-retry debugging.
+          </p>
+        </div>
+        <div class="identity-card">
+          <p class="identity-label">Signed in</p>
+          <strong data-testid="greeting">Loading user...</strong>
+          <button type="button" id="logout-button" class="secondary-button">Log out</button>
+        </div>
+      </section>
+
+      <section class="metrics-grid">
+        <article class="metric-card">
+          <span>Blockers</span>
+          <strong data-testid="metric-blockers">--</strong>
+        </article>
+        <article class="metric-card">
+          <span>Releases today</span>
+          <strong data-testid="metric-releases">--</strong>
+        </article>
+        <article class="metric-card">
+          <span>Flaky tests</span>
+          <strong data-testid="metric-flaky">--</strong>
+        </article>
+        <article class="metric-card">
+          <span>Stability</span>
+          <strong data-testid="metric-stability">--</strong>
+        </article>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <div class="section-header">
+            <h2>Data source</h2>
+            <span class="badge" data-testid="data-source">Loading...</span>
+          </div>
+          <p class="lede">
+            The mocking test replaces the `/api/metrics` response to prove the UI reacts correctly
+            to controlled network conditions.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h2>Release lanes</h2>
+          <ul class="lane-list">
+            <li>
+              <strong>Core checkout</strong>
+              <span>Smoke stable</span>
+            </li>
+            <li>
+              <strong>Billing edge cases</strong>
+              <span>Needs focused regression</span>
+            </li>
+            <li>
+              <strong>Mobile profile sync</strong>
+              <span>Cross-device verification scheduled</span>
+            </li>
+          </ul>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
+

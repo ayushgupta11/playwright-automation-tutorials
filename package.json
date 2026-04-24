@@ -1,0 +1,35 @@
+{
+  "name": "playwright-automation-kt",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Playwright knowledge transfer monorepo covering automation basics, reporting, MCP workflows, and advanced testing patterns.",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "workspaces": [
+    "projects/*"
+  ],
+  "scripts": {
+    "install:browsers": "playwright install",
+    "test:wiki": "npm run test --workspace @kt/wiki-playwright-basics",
+    "test:wiki:headed": "npm run test:headed --workspace @kt/wiki-playwright-basics",
+    "test:react": "npm run test --workspace @kt/react-vite-tailwind-e2e",
+    "test:react:failure-demo": "npm run test:failure-demo --workspace @kt/react-vite-tailwind-e2e",
+    "start:react": "npm run dev --workspace @kt/react-vite-tailwind-e2e",
+    "test:mcp": "npm run test --workspace @kt/playwright-mcp-codex",
+    "start:mcp": "npm run demo --workspace @kt/playwright-mcp-codex",
+    "test:advanced": "npm run test --workspace @kt/playwright-advanced-features",
+    "start:advanced": "npm run demo --workspace @kt/playwright-advanced-features",
+    "test:all": "npm run test:wiki && npm run test:react && npm run test:mcp && npm run test:advanced",
+    "report:wiki": "npm run report --workspace @kt/wiki-playwright-basics",
+    "report:react": "npm run report --workspace @kt/react-vite-tailwind-e2e",
+    "report:mcp": "npm run report --workspace @kt/playwright-mcp-codex",
+    "report:advanced": "npm run report --workspace @kt/playwright-advanced-features"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.8.1",
+    "typescript": "^5.6.3"
+  }
+}
+

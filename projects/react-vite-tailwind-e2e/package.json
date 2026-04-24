@@ -1,0 +1,29 @@
+{
+  "name": "@kt/react-vite-tailwind-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "React + Vite + Tailwind demo app with Playwright E2E tests, screenshots, video, trace, and reporting examples.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "playwright test -c playwright.config.ts --grep-invert @failure-demo",
+    "test:headed": "playwright test -c playwright.config.ts --headed --grep-invert @failure-demo",
+    "test:failure-demo": "playwright test -c playwright.config.ts tests/reporting-demo.spec.ts",
+    "report": "playwright show-report playwright-report"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.4.10"
+  }
+}
+

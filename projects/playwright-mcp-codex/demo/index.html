@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Assist Queue</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Playwright MCP + Codex demo target</p>
+        <h1>Agent Assist Queue</h1>
+        <p class="lede">
+          This page is intentionally small, accessible, and deterministic so Coding Agents can
+          inspect it through Playwright MCP and then help turn observations into stable Playwright
+          tests.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Queue a task</h2>
+          <form id="task-form" class="form">
+            <label>
+              <span>Task title</span>
+              <input id="task-title" name="title" placeholder="Record trace walkthrough" />
+            </label>
+
+            <label>
+              <span>Priority</span>
+              <select id="task-priority" name="priority">
+                <option value="ready">Ready for demo</option>
+                <option value="review">Needs review</option>
+                <option value="blocker">Blocker</option>
+              </select>
+            </label>
+
+            <label>
+              <span>Owner</span>
+              <select id="task-owner" name="owner">
+                <option value="Ayush Gupta">Ayush Gupta</option>
+                <option value="QA Guild">QA Guild</option>
+                <option value="Release Captain">Release Captain</option>
+              </select>
+            </label>
+
+            <button type="submit">Queue task</button>
+          </form>
+          <p class="hint">
+            This form is a good MCP target because each control has a clear role and accessible
+            label.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h2>Queue state</h2>
+          <div class="kpis">
+            <div class="metric">
+              <span>Blockers</span>
+              <strong data-testid="blocker-count">1</strong>
+            </div>
+            <div class="metric">
+              <span>Ready</span>
+              <strong data-testid="ready-count">2</strong>
+            </div>
+            <div class="metric">
+              <span>Needs review</span>
+              <strong data-testid="review-count">1</strong>
+            </div>
+          </div>
+
+          <div class="filters" role="tablist" aria-label="Queue filters">
+            <button type="button" class="filter is-active" data-filter="all">All</button>
+            <button type="button" class="filter" data-filter="blocker">Blockers</button>
+            <button type="button" class="filter" data-filter="ready">Ready for demo</button>
+            <button type="button" class="filter" data-filter="review">Needs review</button>
+          </div>
+
+          <ul class="task-list" data-testid="task-list" aria-live="polite"></ul>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>Best-practice talking points</h2>
+        <ul class="guidance-list">
+          <li>Start Codex on a deterministic local page before pointing it at a flaky upstream system.</li>
+          <li>Use MCP for fast inspection and interaction, then codify the stable behavior in Playwright tests.</li>
+          <li>Give the agent the exact URL, expected outcome, and artifacts you want back.</li>
+          <li>Keep secrets and destructive workflows out of demo prompts.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
+
