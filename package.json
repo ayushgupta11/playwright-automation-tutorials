@@ -19,6 +19,7 @@
     "test:mcp": "npm run test --workspace @kt/playwright-mcp-codex",
     "start:mcp": "npm run demo --workspace @kt/playwright-mcp-codex",
     "test:advanced": "npm run test --workspace @kt/playwright-advanced-features",
+    "test:advanced:headed": "npm run test:headed --workspace @kt/playwright-advanced-features",
     "start:advanced": "npm run demo --workspace @kt/playwright-advanced-features",
     "test:all": "npm run test:wiki && npm run test:react && npm run test:mcp && npm run test:advanced",
     "report:wiki": "npm run report --workspace @kt/wiki-playwright-basics",
@@ -32,4 +33,3 @@
     "typescript": "^5.6.3"
   }
 }
-
